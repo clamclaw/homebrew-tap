@@ -1,6 +1,6 @@
 cask "cmdhitotap" do
-  version "1.0.0"
-  sha256 "55066814dcde7796b1cacb5fee9e35f5e97d67d314f203e0f8665b8adc8f91d5"
+  version "1.0.1"
+  sha256 "e9e7d9e99d1e7447cc85d8b9de97e8e105d2e2cbd79b7870018f9eaad949d87f"
 
   url "https://github.com/clamclaw/cmdhitotap/releases/download/v#{version}/CMD-HitoTap.dmg"
   name "CMD HitoTap"
